@@ -394,8 +394,8 @@ catalogs:
       specifier: ^1.6.1
       version: 1.6.1
     stylelint-config-standard:
-      specifier: ^38.0.0
-      version: 38.0.0
+      specifier: ^40.0.0
+      version: 40.0.0
     stylelint-order:
       specifier: ^7.0.0
       version: 7.0.0
@@ -798,7 +798,7 @@ importers:
         version: 1.6.1(postcss-html@1.8.0)(stylelint@16.21.0(typescript@5.8.3))
       stylelint-config-standard:
         specifier: 'catalog:'
-        version: 38.0.0(stylelint@16.21.0(typescript@5.8.3))
+        version: 40.0.0(stylelint@16.21.0(typescript@5.8.3))
       stylelint-order:
         specifier: 'catalog:'
         version: 7.0.0(stylelint@16.21.0(typescript@5.8.3))
@@ -8995,11 +8995,17 @@ packages:
     peerDependencies:
       stylelint: ^16.16.0
 
-  stylelint-config-standard@38.0.0:
-    resolution: {integrity: sha512-uj3JIX+dpFseqd/DJx8Gy3PcRAJhlEZ2IrlFOc4LUxBX/PNMEQ198x7LCOE2Q5oT9Vw8nyc4CIL78xSqPr6iag==}
-    engines: {node: '>=18.12.0'}
+  stylelint-config-recommended@18.0.0:
+    resolution: {integrity: sha512-mxgT2XY6YZ3HWWe3Di8umG6aBmWmHTblTgu/f10rqFXnyWxjKWwNdjSWkgkwCtxIKnqjSJzvFmPT5yabVIRxZg==}
+    engines: {node: '>=20.19.0'}
     peerDependencies:
-      stylelint: ^16.18.0
+      stylelint: ^17.0.0
+
+  stylelint-config-standard@40.0.0:
+    resolution: {integrity: sha512-EznGJxOUhtWck2r6dJpbgAdPATIzvpLdK9+i5qPd4Lx70es66TkBPljSg4wN3Qnc6c4h2n+WbUrUynQ3fanjHw==}
+    engines: {node: '>=20.19.0'}
+    peerDependencies:
+      stylelint: ^17.0.0
 
   stylelint-order@6.0.4:
     resolution: {integrity: sha512-0UuKo4+s1hgQ/uAxlYU4h0o0HS4NiQDud0NAUNI0aa8FJdmYHA5ZZTFHiV5FpmE3071e9pZx5j0QpVJW5zOCUA==}
@@ -18327,10 +18333,14 @@ snapshots:
     dependencies:
       stylelint: 16.21.0(typescript@5.8.3)
 
-  stylelint-config-standard@38.0.0(stylelint@16.21.0(typescript@5.8.3)):
+  stylelint-config-recommended@18.0.0(stylelint@16.21.0(typescript@5.8.3)):
     dependencies:
       stylelint: 16.21.0(typescript@5.8.3)
-      stylelint-config-recommended: 16.0.0(stylelint@16.21.0(typescript@5.8.3))
+
+  stylelint-config-standard@40.0.0(stylelint@16.21.0(typescript@5.8.3)):
+    dependencies:
+      stylelint: 16.21.0(typescript@5.8.3)
+      stylelint-config-recommended: 18.0.0(stylelint@16.21.0(typescript@5.8.3))
 
   stylelint-order@6.0.4(stylelint@16.21.0(typescript@5.8.3)):
     dependencies:
