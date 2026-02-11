@@ -1,0 +1,100 @@
+{
+  "folders": [
+    {
+      "name": "@web/bw-ly-pc",
+      "path": "apps/bw-ly-pc",
+    },
+    {
+      "name": "@web/commitlint-config",
+      "path": "internal/lint-configs/commitlint-config",
+    },
+    {
+      "name": "@web/eslint-config",
+      "path": "internal/lint-configs/eslint-config",
+    },
+    {
+      "name": "@web/prettier-config",
+      "path": "internal/lint-configs/prettier-config",
+    },
+    {
+      "name": "@web/stylelint-config",
+      "path": "internal/lint-configs/stylelint-config",
+    },
+    {
+      "name": "@web/node-utils",
+      "path": "internal/node-utils",
+    },
+    {
+      "name": "@web/tailwind-config",
+      "path": "internal/tailwind-config",
+    },
+    {
+      "name": "@web/tsconfig",
+      "path": "internal/tsconfig",
+    },
+    {
+      "name": "@web/vite-config",
+      "path": "internal/vite-config",
+    },
+    {
+      "name": "@web-core/composables",
+      "path": "packages/@core/composables",
+    },
+    {
+      "name": "@web-core/shadcn-ui",
+      "path": "packages/@core/ui-kit/shadcn-ui",
+    },
+    {
+      "name": "@web/api-sdk",
+      "path": "packages/api-sdk",
+    },
+    {
+      "name": "@web/icons",
+      "path": "packages/icons",
+    },
+    {
+      "name": "@web/locales",
+      "path": "packages/locales",
+    },
+    {
+      "name": "@web/preferences",
+      "path": "packages/preferences",
+    },
+    {
+      "name": "@web/request",
+      "path": "packages/request",
+    },
+    {
+      "name": "@web/router",
+      "path": "packages/router",
+    },
+    {
+      "name": "@web/stores",
+      "path": "packages/stores",
+    },
+    {
+      "name": "@web/styles",
+      "path": "packages/styles",
+    },
+    {
+      "name": "@web/types",
+      "path": "packages/types",
+    },
+    {
+      "name": "@web/ui-common",
+      "path": "packages/ui-common",
+    },
+    {
+      "name": "@web/utils",
+      "path": "packages/utils",
+    },
+    {
+      "name": "@web/turbo-run",
+      "path": "scripts/turbo-run",
+    },
+    {
+      "name": "@web/vsh",
+      "path": "scripts/vsh",
+    },
+  ],
+}

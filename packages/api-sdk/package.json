@@ -1,0 +1,32 @@
+{
+  "name": "@web/api-sdk",
+  "version": "5.5.9",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@pinia/colada": "catalog:",
+    "@vueuse/core": "catalog:",
+    "@web-core/composables": "workspace:*",
+    "@web/preferences": "workspace:*",
+    "@web/request": "workspace:*",
+    "@web/router": "workspace:*",
+    "@web/stores": "workspace:*",
+    "@web/types": "workspace:*",
+    "@web/utils": "workspace:*",
+    "vue": "catalog:",
+    "vue-router": "catalog:",
+    "watermark-js-plus": "catalog:"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@web/tsconfig",
+  "version": "5.5.9",
+  "private": true,
+  
+  
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webjs/vue-web-admin.git",
+    "directory": "internal/tsconfig"
+  },
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "base.json",
+    "library.json",
+    "node.json",
+    "web-app.json",
+    "web.json"
+  ],
+  "dependencies": {
+    "@web/types": "workspace:*",
+    "vite": "catalog:"
+  }
+}

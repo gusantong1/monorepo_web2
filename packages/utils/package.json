@@ -1,0 +1,49 @@
+{
+  "name": "@web/utils",
+  "version": "5.5.9",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webjs/vue-web-admin.git",
+    "directory": "packages/utils"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@ctrl/tinycolor": "catalog:",
+    "@tanstack/vue-store": "catalog:",
+    "@types/crypto-js": "catalog:",
+    "@types/pako": "catalog:",
+    "@vue/shared": "catalog:",
+    "@web/types": "workspace:*",
+    "clsx": "catalog:",
+    "crypto-js": "catalog:",
+    "dayjs": "catalog:",
+    "defu": "catalog:",
+    "js-md5": "catalog:",
+    "lodash.clonedeep": "catalog:",
+    "lodash.get": "catalog:",
+    "lodash.isequal": "catalog:",
+    "lodash.set": "catalog:",
+    "nprogress": "catalog:",
+    "pako": "catalog:",
+    "tailwind-merge": "catalog:",
+    "theme-colors": "catalog:",
+    "vue-router": "catalog:"
+  },
+  "devDependencies": {
+    "@types/lodash.clonedeep": "catalog:",
+    "@types/lodash.get": "catalog:",
+    "@types/lodash.isequal": "catalog:",
+    "@types/lodash.set": "catalog:",
+    "@types/nprogress": "catalog:"
+  }
+}

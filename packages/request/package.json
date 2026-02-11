@@ -1,0 +1,30 @@
+{
+  "name": "@web/request",
+  "version": "5.5.9",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webjs/vue-web-admin.git",
+    "directory": "packages/effects/request"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@web/locales": "workspace:*",
+    "@web/utils": "workspace:*",
+    "axios": "catalog:",
+    "qs": "catalog:"
+  },
+  "devDependencies": {
+    "@types/qs": "catalog:",
+    "axios-mock-adapter": "catalog:"
+  }
+}
